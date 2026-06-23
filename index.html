@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>www.xyzClothing.com</title>
+</head>
+<body>
+    <script>
+let age = "15 years old";
+ alert("im" +" " + age);
+
+ let visitorsVisited = localStorage.getItem (`visitCount`)
+ if (visitorsVisited === null ){
+visitorsVisited = 1;
+ } else {
+     visitorsVisited= parseInt(visitorsVisited) + 1;
+ }
+ localStorage.setItem(`visitCount`, visitorsVisited);
+ alert(`you have visited this page ${visitorsVisited} times`);
+let birthDate = (2011)
+alert(`your birth year is ${birthDate}`);
+
+let visitorsName = ("john Doe")
+let product = ("t-shirt")
+let Quantity = (5)
+
+document.write(visitorsName +" "+ "orderd" +"5"+ "t-shirts" +" "+"on XYZ clothing.com" )
+
+
+    </script>
+</body>
+</html>
